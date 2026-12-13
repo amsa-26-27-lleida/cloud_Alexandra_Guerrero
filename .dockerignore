@@ -1,0 +1,8 @@
+README.md
+__pycache__
+.venv
+.vscode
+.gitignore
+database.db
+.git
+/db/__pycache__
