@@ -1,8 +1,15 @@
 README.md
-__pycache__
+**/__pycache__
+# compilat de python
+**/*.pyc 
 .venv
 .vscode
 .gitignore
 database.db
 .git
-/db/__pycache__
+documentation
+Dockerfile
+.dockerignore
+docker.compose.yml
+compose.yaml
+
