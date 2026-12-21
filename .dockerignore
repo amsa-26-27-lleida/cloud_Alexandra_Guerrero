@@ -1,0 +1,15 @@
+README.md
+**/__pycache__
+# compilat de python
+**/*.pyc 
+.venv
+.vscode
+.gitignore
+database.db
+.git
+documentation
+Dockerfile
+.dockerignore
+docker.compose.yml
+compose.yaml
+
